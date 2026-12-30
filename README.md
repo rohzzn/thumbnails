@@ -3,6 +3,8 @@
 
 # YouTube Thumbnail Downloader
 
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
+
 A web-based application that allows users to download thumbnails from YouTube videos. This application is built using JavaScript.
 
 ## Features
